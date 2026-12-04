@@ -1,0 +1,19 @@
+# Public distribution repository: allow only approved website files.
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!guide.html
+!support.html
+!privacy.html
+!license.html
+!assets/
+assets/*
+!assets/site.css
+!assets/app-icon.png
+!assets/01_rename_preview.png
+!assets/02_split_preview.png
+!assets/03_group_merge_preview.png
+!assets/04_help_and_shortcuts.png
+!assets/05_settings_and_language.png
