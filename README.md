@@ -24,6 +24,4 @@ Metin kuralları seçilebilir metin içeren PDF’ler içindir. Taranmış belge
 
 [Destek](https://enesk4yh4n-lab.github.io/PDF-Otomasyon/support.html) · [Gizlilik](https://enesk4yh4n-lab.github.io/PDF-Otomasyon/privacy.html) · [Lisans](https://enesk4yh4n-lab.github.io/PDF-Otomasyon/license.html)
 
-Geliştirici: Enes Kayhan · enesk4yh4n@gmail.com
-
 Uygulama bireysel ve ticari kullanım için ücretsizdir ve kapalı kaynak olarak dağıtılır. Bu depo yalnızca tanıtım sayfalarını, kullanıcı belgelerini ve ekran görüntülerini içerir. Uygulamanın kaynak kodlarını içermez. GitHub’ın otomatik oluşturduğu “Source code” arşivleri de yalnızca bu web sitesi dosyalarını kapsar.
